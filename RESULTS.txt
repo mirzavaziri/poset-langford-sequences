@@ -1,0 +1,58 @@
+
+== Chains: Langford and Skolem  (0.0 s)
+PASS  chains n = 3..8 have [2, 2, 0, 0, 52, 300] Langford sequences   [[2, 2, 0, 0, 52, 300]]
+PASS  a chain is Langford iff n = 0, 3 (mod 4)   [[]]
+PASS  Skolem variant (windows one shorter): 1, 0, 0, 6, 10, 0, 0, 504 sequences for n = 1..8   [[1, 0, 0, 6, 10, 0, 0, 504]]
+PASS  chain C_k with a hole at h: exists iff h odd and k = 0, 3 or h even and k = 1, 2 (mod 4), k <= 8   [[]]
+
+== Definition, examples and necessary conditions  (0.7 s)
+PASS  D(54): 3 6 18 3 2 54 6 2 9 18 27 1 9 1 54 27 is a Langford sequence
+PASS  in every sequence found, closed windows of incomparable elements are disjoint, and reverses are sequences too (400 random posets)   [0]
+PASS  the multisets {d(x)} are exactly the sequences 1 <= a_1 <= ... <= a_n with a_i <= i (Catalan), n <= 6   [[]]
+PASS  the number of posets up to isomorphism is 1, 2, 5, 16, 63, 318 for n = 1..6
+PASS  c < d < e and a, b < e: parity, antichain and top conditions hold, the Hall-type inequality fails for {a, b, d} (4 > 3), no sequence
+PASS  B_2 with a new top, and a < b < c, d < e: every necessary condition holds, no sequence
+PASS  weak orders W(k, r) with r >= 2 fail the antichain inequality (k <= 5, r <= 4)   [[]]
+
+== Table 1 values: connected posets and the necessary conditions  (1.0 s)
+PASS  n = 3: 3 connected, 1 with parity, 1 pass parity + antichain + top, 1 pass parity + Hall, 1 Langford   [computed (3, 3, 1, 1, 1, 1)]
+PASS  n = 4: 10 connected, 4 with parity, 2 pass parity + antichain + top, 2 pass parity + Hall, 2 Langford   [computed (4, 10, 4, 2, 2, 2)]
+PASS  n = 5: 44 connected, 20 with parity, 7 pass parity + antichain + top, 6 pass parity + Hall, 4 Langford   [computed (5, 44, 20, 7, 6, 4)]
+PASS  n = 6: 238 connected, 116 with parity, 35 pass parity + antichain + top, 23 pass parity + Hall, 16 Langford   [computed (6, 238, 116, 35, 23, 16)]
+PASS  n = 7: 1650 connected, 814 with parity, 229 pass parity + antichain + top, 132 pass parity + Hall, 70 Langford   [computed (7, 1650, 814, 229, 132, 70)]
+PASS  ... over all 2045 posets with 7 elements   [2045]
+PASS  Table 3 values, connected Langford posets with n<=5: {'r1': 7}   [computed {'r1': 7}]
+PASS  Table 3 values, connected Langford posets with n=6: {'r1': 14, 'r2': 1, 'iso': 1}   [computed {'r1': 14, 'r2': 1, 'iso': 1}]
+PASS  Table 3 values, connected Langford posets with n=7: {'r1': 46, 'r2': 10, 'determined': 5, 'iso': 7, 'noniso': 2}   [computed {'r1': 46, 'iso': 7, 'r2': 10, 'determined': 5, 'noniso': 2}]
+
+== Constructions: ordinal sums, spiders, trees  (3.4 s)
+PASS  Table 2 values, rooted trees n = 3..10: parity / Langford down-trees / Langford up-trees = [(1, 1, 1), (2, 2, 1), (4, 3, 0), (9, 6, 0), (24, 17, 1), (58, 35, 2), (141, 87, 1), (355, 207, 1)]   [computed [(1, 1, 1), (2, 2, 1), (4, 3, 0), (9, 6, 0), (24, 17, 1), (58, 35, 2), (141, 87, 1), (355, 207, 1)]]
+PASS  every Langford up-tree with <= 10 vertices has at most two leaves
+PASS  for each n <= 10 at most three up-trees satisfy the Hall-type inequality without being Langford   [[0, 0, 0, 0, 2, 3, 2, 3]]
+PASS  spider S(p, q) is Langford iff exactly one of p, q is 0 or 1 (mod 4), p, q <= 6   [[]]
+PASS  S(1, 1, 3) satisfies parity and the Hall-type inequality but is not Langford
+PASS  S(1, 2) (+) C_k is Langford for every k <= 15 with the parity condition (k = 3, 4, 7, 8, 11, 12, 15)   [[]]
+PASS  P (+) C_k for P = C_3, C_4 and 2p + 3 <= k <= 2p + 6: parity is the Simpson condition, and a sequence exists whenever it holds   [[]]
+
+== Divisor lattices  (15.7 s)
+PASS  every exponent pattern with at most 16 divisors: parity, three primes excluded by antichains, and D(N) Langford exactly for p^a, p^a q (a >= 3) and p^a q^2 (a >= 3) [29 patterns]   [[]]
+PASS  D(12), D(36), D(216) (p^2 q, p^2 q^2, p^3 q^3) have no Langford sequence
+PASS  p^3 q^3 satisfies all necessary conditions
+PASS  p^5 q^3: the antichain {p^3 q^3, p^4 q^2, p^5 q} has weight 49 > 48; p^6 q^6: weight 125 > 98
+PASS  the quoted sequences of D(p^a q) for m = a + 1 = 4, 7, 8, 11 are Langford sequences
+PASS  the block lemma for {t_1..t_m, b_1, b_2, b_3}: positions, distances and disjoint windows, all admissible m <= 2000   [[]]
+PASS  D(p^a q), m = a + 1 in 12..24 with m = 0, 3 (mod 4): a defect-5 block followed by the t-block is a Langford sequence   [m = [12, 15, 16, 19, 20, 23, 24]]
+PASS  Table 4 values: D(54) has 12 Langford sequences (6 up to reversal), and one of them alone determines the poset   [12]
+PASS  Table 4 values: D(108) has 10 Langford sequences (5 up to reversal), and one of them alone determines the poset   [10]
+PASS  Table 4 values: D(324) has 2 Langford sequences (1 up to reversal)   [2]
+PASS  Table 4 values: D(1458) has 5544 Langford sequences (2772 up to reversal), and one of them alone determines the poset   [5544]
+INFO  not rerun here: D(972) (44 sequences up to reversal, reconstruction number 2) and the non-existence for D(432) = p^4 q^3 (both are long searches)
+PASS  the sequence quoted for D(324) is one of its two sequences
+PASS  three other posets (4 above 3 instead of 2; 12 above 9 instead of 6; both) have the same two sequences, none is isomorphic to D(324), and the first is a lattice
+PASS  the multiset {tau(e) : e | N} determines the exponents of N (every pattern with tau(N) <= 240)   [1142 patterns, []]
+
+== Reconstruction: chains and twins  (147.7 s)
+PASS  a poset is a chain iff {d(x)} = {1, ..., n} (all posets with <= 6 elements)
+PASS  the two seven-element posets: d = (1, 1, 2, 2, 4, 5, 7), six sequences each, the same six (the three quoted and their reverses), and not isomorphic
+
+43 checks, 43 passed, 0 failed, 148 s

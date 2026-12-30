@@ -1,0 +1,12 @@
+{
+  "title": "Langford-type arrangements of poset elements: verification code",
+  "upload_type": "software",
+  "version": "1.0",
+  "description": "Standard-library Python code for Langford sequences of finite posets: two copies of every element x enclose exactly |down(x)| entries, all comparable with x. It recomputes by exhaustive search the classical counts, the necessary conditions (parity, antichain inequality, maximal elements, a Hall-type inequality) over all connected posets with at most seven elements, rooted trees with at most ten vertices viewed as down-trees and up-trees, spiders and ordinal sums with chains, the classification of Langford divisor lattices for small divisor counts and the explicit construction for D(p^a q), the reconstruction statistics of small Langford posets, and two pairs of non-isomorphic posets with the same Langford sequences.",
+  "creators": [
+    {"name": "Mirzavaziri, Madjid", "affiliation": "Ferdowsi University of Mashhad"},
+    {"name": "Yaqubi, Daniel", "affiliation": "University of Torbat-e Jam"}
+  ],
+  "license": "MIT",
+  "keywords": ["Langford sequences", "Skolem sequences", "partially ordered sets", "divisor lattices", "exhaustive search"]
+}
