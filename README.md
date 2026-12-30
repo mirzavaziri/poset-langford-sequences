@@ -1,5 +1,7 @@
 # Langford-type arrangements of poset elements
 
+Archived version: [doi:10.5281/zenodo.25810667](https://doi.org/10.5281/zenodo.25810667).
+
 Langford's classical problem asks for a row containing two copies of each of `1, ..., n` in which the two
 copies of `k` are separated by exactly `k` entries (possible iff `n = 0, 3 (mod 4)`). Here the chain is replaced
 by an arbitrary finite poset `P`. A **Langford sequence** of `P` is a word in which every element `x` occurs
